@@ -1,0 +1,4 @@
+selasa
+rabu 
+kamis
+jumat
